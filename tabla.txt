@@ -1,0 +1,4 @@
+id,nombre_tarjeta_madre,modelo,metadata(jsonb),
+ updated, created, metadata_llm(jsonb)[tokens entrada y salida, model], url_source, time_processing, 
+config.py
+2.5-flash

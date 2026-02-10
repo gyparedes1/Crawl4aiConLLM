@@ -1,0 +1,5 @@
+crawl4ai
+google-generativeai
+python-dotenv
+asyncio
+psycopg2-binary
